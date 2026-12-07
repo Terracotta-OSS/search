@@ -17,5 +17,5 @@
 
 //Jenkins integration.
 
-mavenBuild.performRelease increment_pom_version_digit: -1 // increment last digit after release
+mavenBuild.autoRelease increment_pom_version_digit: -1 // increment last digit after release
 
