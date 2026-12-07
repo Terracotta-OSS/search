@@ -16,6 +16,7 @@
  */
 
 //Jenkins integration.
-
-mavenBuild.performRelease increment_pom_version_digit: -1 // increment last digit after release
+// increment last digit after release
+// JDK matching pom enforcer
+mavenBuild.autoRelease increment_pom_version_digit: -1, jdk: '21+'
 

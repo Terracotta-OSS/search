@@ -9,7 +9,7 @@
   <parent>
     <groupId>org.terracotta.forge</groupId>
     <artifactId>forge-parent</artifactId>
-    <version>4.17</version>
+    <version>9.3</version>
   </parent>
 
   <groupId>org.terracotta</groupId>
@@ -20,6 +20,7 @@
   <name>Terracotta Search</name>
 
   <properties>
+    <artifactory-build-name>terracotta-search</artifactory-build-name>
   </properties>
 
   <modules>
