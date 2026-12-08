@@ -18,5 +18,8 @@
 //Jenkins integration.
 // increment last digit after release
 // JDK matching pom enforcer
-mavenBuild.autoRelease increment_pom_version_digit: -1, jdk: '21+'
+mavenBuild.autoRelease(
+	// 4.x gets us a proxy of oss repo
+	mavenBuild.getLegacy4xDefaults() + [increment_pom_version_digit: -1, jdk: '21+']
+)
 
