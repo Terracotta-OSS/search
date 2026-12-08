@@ -20,6 +20,6 @@
 // JDK matching pom enforcer
 mavenBuild.autoRelease(
 	// 4.x gets us a proxy of oss repo
-	mavenBuild.getLegacy4xDefaults() + [increment_pom_version_digit: -1, jdk: '21+']
+	mavenBuild.getLegacy4xDefaults() + [increment_pom_version_digit: -1, jdk: '21+', maven_params: '-Djava.build.version=11']
 )
 
