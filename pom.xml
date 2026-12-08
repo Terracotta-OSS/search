@@ -21,7 +21,7 @@
 
   <properties>
     <artifactory-build-name>terracotta-search</artifactory-build-name>
-    <junit.version>4.12</junit.version>
+    <junit.version>4.13.1</junit.version>
     <hamcrest.version>2.1</hamcrest.version>
     <mockito-core.version>3.0.0</mockito-core.version>
   </properties>
